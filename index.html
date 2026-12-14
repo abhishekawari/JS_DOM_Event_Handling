@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript DOM and Event Handling</title>
+
+    <!-- Link CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Greeting Header -->
+        <h1 id="greeting">Hello</h1>
+
+        <p>Click on the boxes to change their background colour.</p>
+
+        <!-- Colour Boxes -->
+        <div class="color-boxes">
+
+            <button class="color-box red" data-color="red">
+                Red
+            </button>
+
+            <button class="color-box blue" data-color="blue">
+                Blue
+            </button>
+
+            <button class="color-box green" data-color="green">
+                Green
+            </button>
+
+            <button class="color-box yellow" data-color="yellow">
+                Yellow
+            </button>
+
+        </div>
+
+        <!-- Name Input -->
+        <div class="greet-section">
+
+            <label for="nameInput">Enter Your Name:</label>
+
+            <div class="input-row">
+
+                <input
+                    type="text"
+                    id="nameInput"
+                    placeholder="Enter your name"
+                >
+
+                <button id="greetButton" type="button">
+                    Greet Me
+                </button>
+
+            </div>
+
+            <p id="message"></p>
+
+        </div>
+
+    </div>
+
+    <!-- Link JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 650px;
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h1 {
+    color: #25324a;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+p {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+/* Colour Boxes */
+.color-boxes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+/* Individual Box */
+.color-box {
+    height: 100px;
+    border: 3px solid transparent;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Box Colours */
+.red {
+    background-color: white;
+    color: red;
+    border-color: red;
+}
+
+.blue {
+    background-color: white;
+    color: blue;
+    border-color: blue;
+}
+
+.green {
+    background-color: white;
+    color: green;
+    border-color: green;
+}
+
+.yellow {
+    background-color: white;
+    color: #a88600;
+    border-color: #d8b928;
+}
+
+/* Hover Effect */
+.color-box:hover {
+    transform: translateY(-5px);
+}
+
+/* Active Box */
+.color-box.active {
+    border: 3px solid black;
+}
+
+/* Greeting Section */
+.greet-section {
+    text-align: left;
+    max-width: 420px;
+    margin: auto;
+}
+
+/* Input Label */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Input Row */
+.input-row {
+    display: flex;
+    gap: 10px;
+}
+
+/* Input Field */
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* Greeting Button */
+#greetButton {
+    padding: 12px 20px;
+    background-color: #25324a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Button Hover */
+#greetButton:hover {
+    background-color: #40577d;
+}
+
+/* Message */
+#message {
+    color: green;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 520px) {
+
+    .color-boxes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    #greetButton {
+        width: 100%;
+    }
+
+}
